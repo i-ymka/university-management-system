@@ -41,6 +41,8 @@ footer: "UMS · Final Project · BSE2053 Software Architecture and Design"
 BSE2053 — Software Architecture and Design
 Lecturer: Dr. Anthony Ugochukwu Nwosu
 
+<span class="tag">🌐 Live: https://ymka.pythonanywhere.com</span>
+
 ---
 
 ## What is this project?
@@ -52,6 +54,8 @@ A small **web application** that a university uses to manage:
 - **Enrolments** — who takes what, and their grades
 
 It is **not a mock-up**. It runs on a real server, stores real data in a database, and can be shown live.
+
+**Live now:** https://ymka.pythonanywhere.com
 
 ---
 
@@ -145,5 +149,8 @@ That report was the **plan**. It built nothing.
 <span class="sub">University Management System — the Student service of the IUMS, built and running.</span>
 
 <br>
+
+**Try it live:** https://ymka.pythonanywhere.com
+**Source code:** github.com/i-ymka/university-management-system
 
 Demo accounts: `admin / admin123` · `aleksandra / student123`
