@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}My Results{% endblock %}
+{% block content %}
+<h1>My Results</h1>
+<p class="lead">{{ student.name }} · {{ student.matric_no }} · {{ student.programme }} (Year {{ student.year }})</p>
+<table>
+  <thead>
+    <tr><th>Code</th><th>Title</th><th>Credit hours</th><th>Grade</th></tr>
+  </thead>
+  <tbody>
+  {% for r in rows %}
+    <tr>
+      <td>{{ r.code }}</td>
+      <td>{{ r.title }}</td>
+      <td>{{ r.credit_hours }}</td>
+      <td>{{ r.grade or 'in progress' }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

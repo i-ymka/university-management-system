@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Edit' if student else 'New' }} student{% endblock %}
+{% block content %}
+<h1>{{ 'Edit student' if student else 'New student' }}</h1>
+<form method="post" class="form">
+  <label>Matric number</label>
+  <input name="matric_no" value="{{ student.matric_no if student else '' }}" required>
+  <label>Full name</label>
+  <input name="name" value="{{ student.name if student else '' }}" required>
+  <label>Programme</label>
+  <input name="programme" value="{{ student.programme if student else '' }}" required>
+  <label>Year of study</label>
+  <input name="year" type="number" min="1" max="6" value="{{ student.year if student else 1 }}" required>
+  <label>Email</label>
+  <input name="email" type="email" value="{{ student.email if student else '' }}" required>
+  <div class="form-actions">
+    <button type="submit">Save</button>
+    <a class="btn-ghost" href="{{ url_for('students') }}">Cancel</a>
+  </div>
+</form>
+{% endblock %}

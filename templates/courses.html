@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Courses{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>Courses</h1>
+  {% if session.get('role') == 'admin' %}
+    <a class="btn" href="{{ url_for('course_new') }}">+ Add course</a>
+  {% endif %}
+</div>
+<table>
+  <thead>
+    <tr><th>Code</th><th>Title</th><th>Credit hours</th><th>Lecturer</th>{% if session.get('role') == 'admin' %}<th></th>{% endif %}</tr>
+  </thead>
+  <tbody>
+  {% for c in courses %}
+    <tr>
+      <td>{{ c.code }}</td>
+      <td>{{ c.title }}</td>
+      <td>{{ c.credit_hours }}</td>
+      <td>{{ c.lecturer }}</td>
+      {% if session.get('role') == 'admin' %}
+      <td class="actions">
+        <form method="post" action="{{ url_for('course_delete', cid=c.id) }}"
+              onsubmit="return confirm('Remove {{ c.code }}?')">
+          <button class="link-danger" type="submit">Delete</button>
+        </form>
+      </td>
+      {% endif %}
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

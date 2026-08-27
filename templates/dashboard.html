@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h1>Dashboard</h1>
+<p class="lead">Welcome, {{ session.get('user') }}. This is the Student service of the university system.</p>
+<div class="cards">
+  <div class="card">
+    <div class="card-num">{{ counts.students }}</div>
+    <div class="card-label">Students</div>
+  </div>
+  <div class="card">
+    <div class="card-num">{{ counts.courses }}</div>
+    <div class="card-label">Courses</div>
+  </div>
+  <div class="card">
+    <div class="card-num">{{ counts.enrolments }}</div>
+    <div class="card-label">Enrolments</div>
+  </div>
+</div>
+{% if session.get('role') == 'admin' %}
+<div class="quick">
+  <a class="btn" href="{{ url_for('student_new') }}">+ Add student</a>
+  <a class="btn" href="{{ url_for('course_new') }}">+ Add course</a>
+  <a class="btn" href="{{ url_for('enrolments') }}">Manage enrolments</a>
+</div>
+{% endif %}
+{% endblock %}

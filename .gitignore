@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ums.db
+server.log
+_t.log
+.DS_Store

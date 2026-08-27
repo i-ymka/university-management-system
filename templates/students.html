@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Students{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1>Students</h1>
+  <a class="btn" href="{{ url_for('student_new') }}">+ Add student</a>
+</div>
+<table>
+  <thead>
+    <tr><th>Matric No</th><th>Name</th><th>Programme</th><th>Year</th><th>Email</th><th></th></tr>
+  </thead>
+  <tbody>
+  {% for s in students %}
+    <tr>
+      <td>{{ s.matric_no }}</td>
+      <td>{{ s.name }}</td>
+      <td>{{ s.programme }}</td>
+      <td>{{ s.year }}</td>
+      <td>{{ s.email }}</td>
+      <td class="actions">
+        <a href="{{ url_for('student_edit', sid=s.id) }}">Edit</a>
+        <form method="post" action="{{ url_for('student_delete', sid=s.id) }}"
+              onsubmit="return confirm('Remove {{ s.name }}?')">
+          <button class="link-danger" type="submit">Delete</button>
+        </form>
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
