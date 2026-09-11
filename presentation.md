@@ -53,21 +53,7 @@ A small **web application** that a university uses to manage:
 - **Courses** — the subjects on offer
 - **Enrolments** — who takes what, and their grades
 
-It is **not a mock-up**. It runs on a real server, stores real data in a database, and can be shown live.
-
 **Live now:** https://ymka.pythonanywhere.com
-
----
-
-## Link to Assignment 2
-
-**Assignment 2** designed the whole university as an **IUMS** — a set of microservices (Student, Learning, Library, Hostel, Finance, HR).
-
-That report was the **plan**. It built nothing.
-
-**This project builds one of those services — the Student service** — and makes it run.
-
-<span class="tag">Microservices at the system level (Assignment 2) · layered architecture inside one service (this project).</span>
 
 ---
 
@@ -90,7 +76,7 @@ That report was the **plan**. It built nothing.
 
 ---
 
-## Demo — Login and roles
+## Login and roles
 
 ![h:420](screenshots/crop/01_login.png)
 
@@ -98,7 +84,7 @@ That report was the **plan**. It built nothing.
 
 ---
 
-## Demo — Admin dashboard
+## Admin dashboard
 
 ![h:340](screenshots/crop/02_dashboard_admin.png)
 
@@ -106,7 +92,7 @@ That report was the **plan**. It built nothing.
 
 ---
 
-## Demo — Manage students (CRUD)
+## Manage students (CRUD)
 
 ![h:330](screenshots/crop/03_students.png)
 
@@ -114,7 +100,7 @@ That report was the **plan**. It built nothing.
 
 ---
 
-## Demo — Enrolments and grades
+## Enrolments and grades
 
 ![h:450](screenshots/crop/06_enrolments.png)
 
@@ -122,7 +108,7 @@ That report was the **plan**. It built nothing.
 
 ---
 
-## Demo — Student view
+## Student view
 
 ![h:300](screenshots/crop/08_my_results.png)
 
